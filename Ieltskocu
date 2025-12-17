@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>IELTS Koçluk Programı | Asya</title>
+  <meta name="description" content="1 Aylık IELTS Koçluk Programı: Listening, Reading, Writing, Speaking için sistemli çalışma planı." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <header class="header">
+    <div class="container nav">
+      <a class="brand" href="#top">Asya IELTS</a>
+      <nav class="menu">
+        <a href="#program">Program</a>
+        <a href="#paket">Paket</a>
+        <a href="#sss">SSS</a>
+        <a class="btn btn-sm" href="#iletisim">İletişim</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="badge">GENEL 1 Aylık IELTS KOÇLUK PROGRAMI</p>
+          <h1>IELTS’e sistemli hazırlan.<br/>Zaman kaybetme, planla ilerle.</h1>
+          <p class="sub">
+            Listening • Reading • Writing • Speaking için düzenli çalışma akışı ve net hedeflerle ilerleme.
+            Sınava nasıl çalışacağını bilmiyorsan, bu program tam sana göre.
+          </p>
+
+          <div class="cta">
+            <a class="btn" href="#paket">Paketi Gör</a>
+            <a class="btn btn-ghost" href="#iletisim">Sor / Satın Al</a>
+          </div>
+
+          <div class="trust">
+            <div class="trust-item">
+              <div class="trust-title">✔ Plan</div>
+              <div class="trust-text">Gün gün çalışma akışı</div>
+            </div>
+            <div class="trust-item">
+              <div class="trust-title">✔ Kontrol</div>
+              <div class="trust-text">Hedef + takip mantığı</div>
+            </div>
+            <div class="trust-item">
+              <div class="trust-title">✔ Netlik</div>
+              <div class="trust-text">Ne yapacağını bilerek ilerle</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h2>Hızlı Başvuru</h2>
+          <p class="muted">DM / WhatsApp / Shopier bağlantılarını buraya koyabilirsin.</p>
+
+          <div class="links">
+            <a class="link" href="https://wa.me/90XXXXXXXXXX" target="_blank" rel="noreferrer">
+              WhatsApp’tan Yaz
+            </a>
+            <a class="link" href="https://instagram.com/asyacqan" target="_blank" rel="noreferrer">
+              Instagram DM
+            </a>
+            <a class="link" href="https://shopier.com/XXXX" target="_blank" rel="noreferrer">
+              Shopier Satın Al
+            </a>
+          </div>
+
+          <p class="small-note">
+            Not: Yukarıdaki linklerdeki <b>XXXXXXXXXX</b> ve <b>XXXX</b> yerlerini kendi bilgilerinle değiştir.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="program" class="section">
+      <div class="container">
+        <h2>Program İçeriği</h2>
+        <p class="muted">Amaç: her modülde sistemli ve kontrollü ilerleme.</p>
+
+        <div class="grid-3">
+          <div class="feature">
+            <h3>Modül Bazlı Plan</h3>
+            <p>Listening, Reading, Writing, Speaking için ayrı ayrı hedefler ve çalışma düzeni.</p>
+          </div>
+          <div class="feature">
+            <h3>Strateji + Teknik</h3>
+            <p>Sık yapılan hatalar, soru tipleri ve puanı yükselten yöntemler.</p>
+          </div>
+          <div class="feature">
+            <h3>Kaynak Kullanımı</h3>
+            <p>Hangi kaynak ne zaman, nasıl kullanılacak? “Boşa çalışma” yok.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="paket" class="section alt">
+      <div class="container">
+        <h2>Paket Detayı</h2>
+
+        <div class="pricing">
+          <div class="price-card">
+            <h3>1 Aylık IELTS Koçluk Programı</h3>
+            <p class="muted">Bu program kişisel (1-to-1) takip değildir.</p>
+
+            <ul class="list">
+              <li>✅ 4 modül için planlı çalışma akışı</li>
+              <li>✅ Hedef belirleme + ilerleme mantığı</li>
+              <li>✅ Strateji seti: sınav odaklı teknikler</li>
+              <li>✅ Zaman yönetimi ve çalışma düzeni</li>
+              <li>✅ “Nereden başlayacağım?” sorununu bitirir</li>
+            </ul>
+
+            <div class="price-row">
+              <span class="price">₺…</span>
+              <span class="muted">/ ay</span>
+            </div>
+
+            <div class="cta">
+              <a class="btn" href="https://shopier.com/XXXX" target="_blank" rel="noreferrer">Shopier ile Satın Al</a>
+              <a class="btn btn-ghost" href="#iletisim">Soru Sor</a>
+            </div>
+
+            <p class="small-note">
+              Fiyatı “₺…” kısmına yazabilirsin.
+            </p>
+          </div>
+
+          <div class="note-card">
+            <h3>Kimler için?</h3>
+            <ul class="list">
+              <li>• IELTS’e başlıyor ama nereden çalışacağını bilmiyor</li>
+              <li>• Çok vakit kaybedip ilerleyemeyen</li>
+              <li>• Düzensiz çalışıp band hedefi tutturamayan</li>
+            </ul>
+
+            <h3>Kimler için uygun değil?</h3>
+            <ul class="list">
+              <li>• Günlük birebir takip/ödev kontrol bekleyen</li>
+              <li>• Her gün özel ders formatı isteyen</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="sss" class="section">
+      <div class="container">
+        <h2>SSS</h2>
+
+        <details class="faq" open>
+          <summary>Bu program birebir koçluk mu?</summary>
+          <p>Hayır. Program süresince birebir takip sağlanmaz. Bu, sistemli bir çalışma planı ve strateji paketidir.</p>
+        </details>
+
+        <details class="faq">
+          <summary>Ne kadar sürede etkisini görürüm?</summary>
+          <p>Düzenli uygularsan 1 ay içinde net ilerleme görürsün. Hedef, “ne çalışacağını bilerek” ilerlemen.</p>
+        </details>
+
+        <details class="faq">
+          <summary>Hangi seviyeye uygun?</summary>
+          <p>Genel IELTS hazırlığı yapan çoğu seviye için uygundur. (İstersen seviye belirleme notu ekleriz.)</p>
+        </details>
+      </div>
+    </section>
+
+    <section id="iletisim" class="section alt">
+      <div class="container">
+        <h2>İletişim</h2>
+        <p class="muted">En hızlı: WhatsApp / Instagram DM</p>
+
+        <div class="contact">
+          <a class="btn" href="https://wa.me/90XXXXXXXXXX" target="_blank" rel="noreferrer">WhatsApp</a>
+          <a class="btn btn-ghost" href="https://instagram.com/asyacqan" target="_blank" rel="noreferrer">Instagram</a>
+          <a class="btn btn-ghost" href="mailto:emailin@ornek.com">E-posta</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© <span id="y"></span> Asya IELTS</span>
+      <span class="muted">Tüm hakları saklıdır.</span>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("y").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
